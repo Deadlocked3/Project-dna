@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bq55k1ofp41w5"]
+
+[ext_resource type="Script" uid="uid://cyeadk7ki54fw" path="res://Lab/choose_world.gd" id="1_vq6v4"]
+
+[node name="ChooseWorld" type="Control" unique_id=921335004]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_vq6v4")

@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://di027mf3eebj3"]
+
+[ext_resource type="Texture2D" uid="uid://dgi00jl7jvte5" path="res://Images/Naturals/Alive/champignon.png" id="1_do4kf"]
+
+[node name="InfosScan" type="Control" unique_id=385386778]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1831500788]
+position = Vector2(508, 231)
+texture = ExtResource("1_do4kf")
+
+[node name="Label" type="Label" parent="." unique_id=1040054264]
+layout_mode = 0
+offset_left = 756.0
+offset_top = 410.0
+offset_right = 944.0
+offset_bottom = 456.0
+text = "Shit happends"

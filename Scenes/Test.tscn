@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dli0au2ctyw5g"]
+
+[ext_resource type="Script" uid="uid://c0m64cw88cglp" path="res://test.gd" id="1_myinc"]
+
+[node name="Test" type="Control" unique_id=2056562262]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_myinc")

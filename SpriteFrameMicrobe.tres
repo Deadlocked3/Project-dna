@@ -1,0 +1,39 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://ck5l43vkeft2t"]
+
+[ext_resource type="Texture2D" uid="uid://ccym4s51pnixu" path="res://Images/Microbes/Microbe_Blue.png" id="1_id33u"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x32po"]
+atlas = ExtResource("1_id33u")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_deh1b"]
+atlas = ExtResource("1_id33u")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_26qf8"]
+atlas = ExtResource("1_id33u")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hs5tw"]
+atlas = ExtResource("1_id33u")
+region = Rect2(192, 0, 64, 64)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x32po")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_deh1b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_26qf8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hs5tw")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 2.0
+}]
